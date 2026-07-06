@@ -1,0 +1,24 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+body,html{
+    height: 100%;
+    width: 100%;
+}
+
+.header-section{
+
+    text-align: center;
+}
+
+.imageCart{
+    height: 500px;
+    width: 500px;
+}
+
+.image{
+    height: 90%;
+    width: 100%;
+}
